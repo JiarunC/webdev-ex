@@ -71,3 +71,45 @@
 .washu-logo-wordmark {
   fill: var(--washu-black);
 }
+
+/* Reviewer Diff Mode (activated by submitting "showdiff" in header search) */
+#root .show-diff .diff-highlight,
+#root .show-diff .diff-highlight h4,
+#root .show-diff .diff-highlight h5,
+#root .show-diff .diff-highlight h6,
+#root .show-diff .diff-highlight p,
+#root .show-diff .diff-highlight li,
+#root .show-diff .diff-highlight span,
+#root .show-diff .diff-highlight strong,
+#root .show-diff .diff-highlight em,
+#root .show-diff .diff-highlight a,
+#root .show-diff .diff-highlight button,
+#root .show-diff .diff-highlight summary,
+#root .show-diff .diff-highlight svg {
+  color: var(--diff-cyan);
+}
+
+#root .show-diff .diff-highlight a:hover,
+#root .show-diff .diff-highlight button:hover,
+#root .show-diff .diff-highlight summary:hover {
+  color: var(--diff-cyan-dark);
+}
+
+#root .show-diff .diff-highlight li::marker {
+  color: var(--diff-cyan);
+}
+
+#root .show-diff .button.diff-highlight,
+#root .show-diff .accordion--nav.diff-highlight summary,
+#root .show-diff .mobile-page-nav.is-floating.diff-highlight .mobile-page-nav__title {
+  background-color: var(--diff-cyan-bg);
+  color: var(--diff-cyan-dark);
+  border-color: var(--diff-cyan);
+}
+
+#root .show-diff .button.diff-highlight:hover,
+#root .show-diff .accordion--nav.diff-highlight summary:hover {
+  background-color: var(--washu-white);
+  color: var(--diff-cyan-dark);
+  border-color: var(--diff-cyan-dark);
+}
